@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media - SocketWebServer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+<nav class="h-[70px] sticky top-0 w-full px-6 md:px-16 lg:px-24 xl:px-32 flex items-center justify-between z-50 bg-gradient-to-r from-[#0172B0] to-[#023C85] shadow-lg text-white">
+    <a href="/" class="text-xl md:text-2xl font-bold">Sir Tan - SocketWebServer</a>
+    <ul class="md:flex hidden items-center gap-10 font-medium">
+        <li><a href="/" class="hover:text-white/70 transition">Home</a></li>
+        <li><a href="/about" class="hover:text-white/70 transition">About</a></li>
+        <li><a href="/media" class="hover:text-white/70 transition border-b-2 border-white pb-1">Media</a></li>
+    </ul>
+    <button class="menu-btn md:hidden"><svg width="30" height="30" fill="white"><path d="M3 7h24v2H3V7zm0 7h24v2H3v-2zm0 7h24v2H3v-2z"/></svg></button>
+    <div class="mobile-menu absolute top-[70px] left-0 w-full bg-[#0172B0] p-6 hidden md:hidden">
+        <ul class="flex flex-col space-y-4 text-white text-lg">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/media">Media</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="flex-grow max-w-6xl mx-auto p-6 md:p-10 lg:p-12">
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-br from-white to-blue-50 rounded-3xl shadow-2xl p-10 md:p-12 mb-12 border-t-8 border-[#45C2DB]">
+        <div class="flex items-start mb-6">
+            <div class="bg-gradient-to-br from-[#45C2DB] to-[#0172B0] p-4 rounded-2xl shadow-lg">
+                <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+            </div>
+            <div class="ml-6 flex-1">
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-[#45C2DB] to-[#0172B0]">Multimedia Gallery</h1>
+                <p class="text-xl text-gray-700 leading-relaxed">This page demonstrates the server's capability to stream <span class="font-bold text-[#0172B0]">binary data</span> including images, audio, and video files with proper MIME types and range request support.</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-3 gap-4 mt-8">
+            <div class="bg-white rounded-xl p-4 shadow-md text-center border-t-4 border-[#45C2DB] hover:shadow-lg transition-shadow">
+                <div class="text-3xl mb-2">🖼️</div>
+                <div class="font-bold text-gray-800">Images</div>
+                <div class="text-sm text-gray-600 mt-1">JPEG/PNG</div>
+            </div>
+            <div class="bg-white rounded-xl p-4 shadow-md text-center border-t-4 border-[#0172B0] hover:shadow-lg transition-shadow">
+                <div class="text-3xl mb-2">🎵</div>
+                <div class="font-bold text-gray-800">Audio</div>
+                <div class="text-sm text-gray-600 mt-1">MP3/MPEG</div>
+            </div>
+            <div class="bg-white rounded-xl p-4 shadow-md text-center border-t-4 border-[#023C85] hover:shadow-lg transition-shadow">
+                <div class="text-3xl mb-2">🎬</div>
+                <div class="font-bold text-gray-800">Video</div>
+                <div class="text-sm text-gray-600 mt-1">MP4/H.264</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+        <!-- Image Card -->
+        <div class="group bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-[#45C2DB]">
+            <div class="bg-gradient-to-r from-[#45C2DB] to-[#0172B0] p-6">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h2 class="text-2xl font-bold text-white mb-2 flex items-center">
+                            <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            Image Asset
+                        </h2>
+                        <div class="flex items-center space-x-2">
+                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">image/jpeg</span>
+                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">Binary</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="p-6 flex-1 bg-gradient-to-br from-blue-50 to-white">
+                <div class="relative overflow-hidden rounded-xl shadow-2xl border-4 border-white group-hover:border-[#45C2DB] transition-colors duration-300">
+                    <img src="/static/Mugiwaras.jpg" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-500" alt="Local image">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                        <div class="p-4 text-white">
+                            <p class="text-sm font-semibold">✓ Successfully loaded via socket server</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Audio Card -->
+        <div class="group bg-white rounded-2xl shadow-xl p-8 flex flex-col justify-center hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-[#0172B0]">
+            <div class="flex items-center mb-6">
+                <div class="bg-gradient-to-br from-[#0172B0] to-[#023C85] p-4 rounded-2xl shadow-lg group-hover:scale-110 transition-transform">
+                    <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"></path>
+                    </svg>
+                </div>
+                <div class="ml-4">
+                    <h2 class="text-2xl font-bold text-gray-800">Audio Stream</h2>
+                    <div class="flex items-center space-x-2 mt-2">
+                        <span class="bg-[#A7DFEA] text-[#0172B0] text-xs font-semibold px-3 py-1 rounded-full">audio/mpeg</span>
+                        <span class="bg-[#A7DFEA] text-[#0172B0] text-xs font-semibold px-3 py-1 rounded-full">MP3</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-2xl shadow-inner border-2 border-[#0172B0] group-hover:border-[#45C2DB] transition-colors">
+                <audio controls class="w-full">
+                    <source src="/static/BinksnoSake(StrawhatVersion).mp3" type="audio/mpeg">
+                    Your browser does not support audio.
+                </audio>
+                <div class="mt-4 flex items-center justify-center space-x-4 text-sm text-gray-600">
+                    <span class="flex items-center">
+                        <svg class="w-4 h-4 mr-1 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                        </svg>
+                        Streaming enabled
+                    </span>
+                    <span class="text-gray-400">•</span>
+                    <span>Binary transfer</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Card -->
+    <div class="group bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 border-t-4 border-[#023C85]">
+        <div class="bg-gradient-to-r from-[#023C85] to-[#0172B0] p-8">
+            <div class="flex items-center justify-between flex-wrap gap-4">
+                <div class="flex items-center">
+                    <div class="bg-white/20 backdrop-blur-sm p-4 rounded-2xl shadow-lg">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <div class="ml-4">
+                        <h2 class="text-3xl font-bold text-white">Video Player</h2>
+                        <p class="text-blue-100 mt-1">Advanced streaming with range request support</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-white/20 backdrop-blur-sm text-white text-sm font-semibold px-4 py-2 rounded-full">video/mp4</span>
+                    <span class="bg-white/20 backdrop-blur-sm text-white text-sm font-semibold px-4 py-2 rounded-full">Range: bytes</span>
+                    <span class="bg-white/20 backdrop-blur-sm text-white text-sm font-semibold px-4 py-2 rounded-full">Seekable</span>
+                </div>
+            </div>
+        </div>
+        <div class="p-8 bg-gradient-to-br from-blue-50 to-white">
+            <div class="relative">
+                <video controls class="w-full rounded-2xl shadow-2xl border-4 border-white group-hover:border-[#023C85] transition-colors duration-300">
+                    <source src="/static/OnePieceEggheadIslandPart2OfficialTrailerCrunchyroll.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+            </div>
+            <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white p-4 rounded-xl shadow-md text-center border-l-4 border-[#45C2DB] hover:shadow-lg transition-shadow">
+                    <div class="text-2xl font-bold text-[#45C2DB]">206</div>
+                    <div class="text-xs text-gray-600 mt-1">Partial Content</div>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md text-center border-l-4 border-[#0172B0] hover:shadow-lg transition-shadow">
+                    <div class="text-2xl font-bold text-[#0172B0]">✓</div>
+                    <div class="text-xs text-gray-600 mt-1">Range Support</div>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md text-center border-l-4 border-[#0D90BF] hover:shadow-lg transition-shadow">
+                    <div class="text-2xl font-bold text-[#0D90BF]">⚡</div>
+                    <div class="text-xs text-gray-600 mt-1">Fast Seeking</div>
+                </div>
+                <div class="bg-white p-4 rounded-xl shadow-md text-center border-l-4 border-[#023C85] hover:shadow-lg transition-shadow">
+                    <div class="text-2xl font-bold text-[#023C85]">📊</div>
+                    <div class="text-xs text-gray-600 mt-1">Buffered</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Info Banner -->
+    <div class="mt-8 bg-gradient-to-r from-[#0172B0] to-[#45C2DB] rounded-2xl p-6 shadow-xl">
+        <div class="flex items-center justify-center text-white text-center">
+            <svg class="w-6 h-6 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+            <p class="text-lg font-semibold">All media files are served directly through raw socket connections without any web framework</p>
+        </div>
+    </div>
+</main>
+
+<footer class="bg-gray-800 text-white py-6 text-center mt-auto">
+    <p class="text-sm">Server running on Port 8080</p>
+</footer>
+
+<script>
+    const btn = document.querySelector('.menu-btn');
+    const menu = document.querySelector('.mobile-menu');
+    btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+</script>
+</body>
+</html>

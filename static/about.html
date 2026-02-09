@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - SocketWebServer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+<nav class="h-[70px] sticky top-0 w-full px-6 md:px-16 lg:px-24 xl:px-32 flex items-center justify-between z-50 bg-gradient-to-r from-[#0172B0] to-[#023C85] shadow-lg text-white">
+    <a href="/" class="text-xl md:text-2xl font-bold">Sir Tan - SocketWebServer</a>
+    <ul class="md:flex hidden items-center gap-10 font-medium">
+        <li><a href="/" class="hover:text-white/70 transition">Home</a></li>
+        <li><a href="/about" class="hover:text-white/70 transition border-b-2 border-white pb-1">About</a></li>
+        <li><a href="/media" class="hover:text-white/70 transition">Media</a></li>
+    </ul>
+    <button class="menu-btn md:hidden"><svg width="30" height="30" fill="white"><path d="M3 7h24v2H3V7zm0 7h24v2H3v-2zm0 7h24v2H3v-2z"/></svg></button>
+    <div class="mobile-menu absolute top-[70px] left-0 w-full bg-[#0172B0] p-6 hidden md:hidden shadow-xl">
+        <ul class="flex flex-col space-y-4 text-white text-lg">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/media">Media</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="flex-grow max-w-6xl mx-auto p-6 md:p-10 lg:p-12">
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-white to-blue-50 rounded-3xl shadow-2xl p-10 md:p-12 mb-12 border-l-8 border-[#0172B0]">
+        <div class="flex items-start mb-6">
+            <div class="bg-gradient-to-br from-[#0172B0] to-[#45C2DB] p-4 rounded-2xl shadow-lg">
+                <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                </svg>
+            </div>
+            <div class="ml-6 flex-1">
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-[#0172B0] to-[#023C85]">About This Project</h1>
+                <p class="text-xl text-gray-700 leading-relaxed">This web server was built from the ground up to demonstrate <span class="font-bold text-[#0172B0]">low-level network communication</span>. It mimics the behavior of industry-standard servers by manually handling TCP handshakes and HTTP request/response cycles.</p>
+            </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+            <div class="bg-white rounded-xl p-4 shadow-md text-center border-t-4 border-[#0172B0]">
+                <div class="text-3xl font-bold text-[#0172B0]">Python</div>
+                <div class="text-sm text-gray-600 mt-1">Language</div>
+            </div>
+            <div class="bg-white rounded-xl p-4 shadow-md text-center border-t-4 border-[#45C2DB]">
+                <div class="text-3xl font-bold text-[#45C2DB]">Socket</div>
+                <div class="text-sm text-gray-600 mt-1">Library</div>
+            </div>
+            <div class="bg-white rounded-xl p-4 shadow-md text-center border-t-4 border-[#0D90BF]">
+                <div class="text-3xl font-bold text-[#0D90BF]">HTTP</div>
+                <div class="text-sm text-gray-600 mt-1">Protocol</div>
+            </div>
+            <div class="bg-white rounded-xl p-4 shadow-md text-center border-t-4 border-[#023C85]">
+                <div class="text-3xl font-bold text-[#023C85]">TCP</div>
+                <div class="text-sm text-gray-600 mt-1">Transport</div>
+            </div>
+        </div>
+    </section>
+    
+    <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <!-- Technical Details Card -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 border-l-4 border-[#0172B0] hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="flex items-center mb-6">
+                <div class="bg-[#A7DFEA] p-3 rounded-xl shadow-md">
+                    <svg class="w-8 h-8 text-[#0172B0]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                    </svg>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 ml-4">Technical Details</h2>
+            </div>
+            <ul class="space-y-5 text-gray-700">
+                <li class="flex items-start group">
+                    <div class="bg-gradient-to-br from-[#0172B0] to-[#45C2DB] p-2 rounded-lg mr-4 mt-1 group-hover:scale-110 transition-transform">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 5a2 2 0 012-2h7a2 2 0 012 2v4a2 2 0 01-2 2H9l-3 3v-3H4a2 2 0 01-2-2V5z"></path>
+                            <path d="M15 7v2a4 4 0 01-4 4H9.828l-1.766 1.767c.28.149.599.233.938.233h2l3 3v-3h2a2 2 0 002-2V9a2 2 0 00-2-2h-1z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <strong class="text-lg text-[#0172B0]">Raw Socket</strong>
+                        <p class="text-gray-600 mt-1">Direct use of the <code class="bg-gray-100 px-2 py-1 rounded text-sm">socket</code> library for network communication.</p>
+                    </div>
+                </li>
+                <li class="flex items-start group">
+                    <div class="bg-gradient-to-br from-[#0172B0] to-[#45C2DB] p-2 rounded-lg mr-4 mt-1 group-hover:scale-110 transition-transform">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M12.316 3.051a1 1 0 01.633 1.265l-4 12a1 1 0 11-1.898-.632l4-12a1 1 0 011.265-.633zM5.707 6.293a1 1 0 010 1.414L3.414 10l2.293 2.293a1 1 0 11-1.414 1.414l-3-3a1 1 0 010-1.414l3-3a1 1 0 011.414 0zm8.586 0a1 1 0 011.414 0l3 3a1 1 0 010 1.414l-3 3a1 1 0 11-1.414-1.414L16.586 10l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <strong class="text-lg text-[#0172B0]">Protocol</strong>
+                        <p class="text-gray-600 mt-1">Full manual HTTP response header construction and parsing.</p>
+                    </div>
+                </li>
+                <li class="flex items-start group">
+                    <div class="bg-gradient-to-br from-[#0172B0] to-[#45C2DB] p-2 rounded-lg mr-4 mt-1 group-hover:scale-110 transition-transform">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <strong class="text-lg text-[#0172B0]">Concurrency</strong>
+                        <p class="text-gray-600 mt-1">Thread-safe handling of multiple simultaneous connections.</p>
+                    </div>
+                </li>
+                <li class="flex items-start group">
+                    <div class="bg-gradient-to-br from-[#0172B0] to-[#45C2DB] p-2 rounded-lg mr-4 mt-1 group-hover:scale-110 transition-transform">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <strong class="text-lg text-[#0172B0]">Binary</strong>
+                        <p class="text-gray-600 mt-1">Correct handling of non-text assets like images and videos.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        
+        <!-- How It Works Card -->
+        <div class="bg-gradient-to-br from-[#0172B0] to-[#023C85] rounded-2xl shadow-xl p-8 text-white hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="flex items-center mb-6">
+                <div class="bg-white/20 backdrop-blur-sm p-3 rounded-xl shadow-lg">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                </div>
+                <h2 class="text-3xl font-bold ml-4">How It Works</h2>
+            </div>
+            <ol class="space-y-6">
+                <li class="flex items-start group">
+                    <div class="bg-white text-[#0172B0] font-bold text-xl rounded-xl w-10 h-10 flex items-center justify-center mr-4 shadow-lg group-hover:scale-110 transition-transform flex-shrink-0">1</div>
+                    <div class="mt-1">
+                        <p class="font-bold text-lg">Server Initialization</p>
+                        <p class="text-blue-100 text-sm mt-1">Server listens on port 8080 for incoming connections.</p>
+                    </div>
+                </li>
+                <li class="flex items-start group">
+                    <div class="bg-white text-[#0172B0] font-bold text-xl rounded-xl w-10 h-10 flex items-center justify-center mr-4 shadow-lg group-hover:scale-110 transition-transform flex-shrink-0">2</div>
+                    <div class="mt-1">
+                        <p class="font-bold text-lg">TCP Connection</p>
+                        <p class="text-blue-100 text-sm mt-1">Accepts incoming TCP connection from client.</p>
+                    </div>
+                </li>
+                <li class="flex items-start group">
+                    <div class="bg-white text-[#0172B0] font-bold text-xl rounded-xl w-10 h-10 flex items-center justify-center mr-4 shadow-lg group-hover:scale-110 transition-transform flex-shrink-0">3</div>
+                    <div class="mt-1">
+                        <p class="font-bold text-lg">Thread Creation</p>
+                        <p class="text-blue-100 text-sm mt-1">Spawns a new thread to handle the client request.</p>
+                    </div>
+                </li>
+                <li class="flex items-start group">
+                    <div class="bg-white text-[#0172B0] font-bold text-xl rounded-xl w-10 h-10 flex items-center justify-center mr-4 shadow-lg group-hover:scale-110 transition-transform flex-shrink-0">4</div>
+                    <div class="mt-1">
+                        <p class="font-bold text-lg">Request Parsing</p>
+                        <p class="text-blue-100 text-sm mt-1">Parses GET request path and headers manually.</p>
+                    </div>
+                </li>
+                <li class="flex items-start group">
+                    <div class="bg-white text-[#0172B0] font-bold text-xl rounded-xl w-10 h-10 flex items-center justify-center mr-4 shadow-lg group-hover:scale-110 transition-transform flex-shrink-0">5</div>
+                    <div class="mt-1">
+                        <p class="font-bold text-lg">File Serving</p>
+                        <p class="text-blue-100 text-sm mt-1">Serves requested file as binary data with proper headers.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- Architecture Diagram -->
+    <div class="bg-white rounded-2xl shadow-xl p-8 border-t-4 border-[#45C2DB]">
+        <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+            <svg class="w-8 h-8 text-[#45C2DB] mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+            </svg>
+            Server Architecture
+        </h2>
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center">
+            <div class="flex-1 bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl border-2 border-[#A7DFEA] hover:shadow-lg transition-shadow">
+                <div class="text-4xl mb-2">👤</div>
+                <div class="font-bold text-lg text-gray-800">Client</div>
+                <div class="text-sm text-gray-600 mt-2">Browser</div>
+            </div>
+            <div class="text-3xl text-[#0172B0]">→</div>
+            <div class="flex-1 bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl border-2 border-[#0172B0] hover:shadow-lg transition-shadow">
+                <div class="text-4xl mb-2">🔌</div>
+                <div class="font-bold text-lg text-gray-800">Socket</div>
+                <div class="text-sm text-gray-600 mt-2">Port 8080</div>
+            </div>
+            <div class="text-3xl text-[#0172B0]">→</div>
+            <div class="flex-1 bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl border-2 border-[#45C2DB] hover:shadow-lg transition-shadow">
+                <div class="text-4xl mb-2">⚡</div>
+                <div class="font-bold text-lg text-gray-800">Thread</div>
+                <div class="text-sm text-gray-600 mt-2">Handler</div>
+            </div>
+            <div class="text-3xl text-[#0172B0]">→</div>
+            <div class="flex-1 bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl border-2 border-[#023C85] hover:shadow-lg transition-shadow">
+                <div class="text-4xl mb-2">📁</div>
+                <div class="font-bold text-lg text-gray-800">Response</div>
+                <div class="text-sm text-gray-600 mt-2">Files</div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="bg-gray-800 text-white py-6 text-center mt-auto">
+    <p class="text-sm">© 2026 - CSELE102 Parallel & Distributed Computing Assignment</p>
+</footer>
+
+<script>
+    const btn = document.querySelector('.menu-btn');
+    const menu = document.querySelector('.mobile-menu');
+    btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+</script>
+</body>
+</html>
